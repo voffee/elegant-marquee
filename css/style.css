@@ -1,0 +1,73 @@
+
+/* Declaring Root Variables */
+:root {
+    --ribbon-color: #ED2939;
+
+    --dark-text-color: #36454F;
+
+    --page-background-color: #F0F0F0;
+}
+
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--page-background-color);
+}
+
+/* Utility Class */
+.lato-small {
+    font-family: "Lato", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+}
+
+.lato-large {
+    font-family: "Lato", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 20px;
+}
+
+/* General Content Styling */
+.ribbon {
+    background-color: var(--ribbon-color);
+    height: 35px;
+    width: 100%;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-bottom: 3px solid var(--dark-text-color);
+    margin-bottom: 80px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    
+    & p {
+        color: var(--dark-text-color);
+    }
+}
+
+.wrapper {
+    position: relative;
+    background-color: cadetblue;
+    margin-inline: auto;
+    border-top: 1px solid var(--dark-text-color);
+    width: 90%;
+    max-width: 1100px;
+}
+
+.item {
+    height: 100px;
+    width: 100px;
+    background-color: lightgray;
+    border-radius: 5px;
+    position: absolute;
+}
