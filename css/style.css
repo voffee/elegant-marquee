@@ -58,9 +58,9 @@ body {
 .wrapper {
     /* position: relative; */
     margin-inline: auto;
-    border: 1px solid var(--dark-text-color);
+    border: 1.5px solid var(--dark-text-color);
     width: 90%;
-    max-width: 1000px;
+    max-width: 850px;
     overflow: hidden;
 }
 
@@ -69,23 +69,28 @@ body {
     flex-direction: row;
     width: max-content;
     animation: scroll 5s linear infinite;
-    gap: 3rem;
+    gap: 4rem;
 }
 
 .marquee-content {
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 3rem;
+    gap: 4rem;
 }
 
 .item {
-    height: 100px;
-    width: 100px;
+    height: 80px;
+    width: 80px;
     background-color: lightgray;
     border-radius: 5px;
     margin-top: 10px;
     margin-bottom: 10px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     flex-shrink: 0;
 }
 
